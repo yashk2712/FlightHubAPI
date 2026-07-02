@@ -1,0 +1,19 @@
+{
+  "name": "airline-management",
+  "version": "1.0.0",
+  "description": "First Backend Project",
+  "license": "ISC",
+  "author": "yash kulkarni",
+  "type": "commonjs",
+  "main": "src/app.js",
+  "scripts": {
+    "start" : "node src/server.js",
+    "dev" : "nodemon src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "mongoose": "^9.7.0"
+  }
+}
