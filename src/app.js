@@ -53,7 +53,7 @@ app.get('/', (req, res) => {
 
       <footer>
         Built with Node.js, Express &amp; MongoDB &middot;
-        <a href="YOUR_GITHUB_LINK" target="_blank">View source & docs on GitHub</a>
+        <a href="https://github.com/yashk2712/FlightHubAPI" target="_blank">View source & docs on GitHub</a>
       </footer>
     </body>
     </html>
