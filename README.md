@@ -4,6 +4,9 @@ FlightHub API is a RESTful backend application built using Node.js, Express.js, 
 
 The project follows the MVC architecture and emphasizes clean separation of responsibilities using reusable middleware for request validation, pagination, and sorting. It demonstrates how a maintainable backend application can be designed while following RESTful principles and keeping controllers focused on business logic.
 
+🔗 **Live API:** [https://flighthubapi.onrender.com](https://flighthubapi.onrender.com)
+> Note: hosted on Render's free tier — the first request after inactivity may take 30-50 seconds to wake up.
+
 ## 🚀 Features
 
 - CRUD operations along with specifications,
